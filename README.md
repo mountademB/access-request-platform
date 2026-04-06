@@ -293,3 +293,38 @@ This project completes a full enterprise-like portfolio:
 
 Mountadem Badr
 Software Engineer | Full-Stack Developer | Systems-Oriented Builder
+
+## Screenshots
+
+### Login
+![Login](./screenshots/login.png)
+
+### Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### Access Requests List
+![Access Requests List](./screenshots/access-requests-list.png)
+
+### Access Request Detail
+![Access Request Detail](./screenshots/access-request-detail.png)
+
+### New Request
+![New Request](./screenshots/new-request.png)
+
+### Notifications
+![Notifications](./screenshots/notifications.png)
+
+### Users List
+![Users List](./screenshots/users-list.png)
+
+### User Detail
+![User Detail](./screenshots/user-detail.png)
+
+### Roles List
+![Roles List](./screenshots/roles-list.png)
+
+### Role Detail
+![Role Detail](./screenshots/role-detail.png)
+
+### Permissions List
+![Permissions List](./screenshots/permissions-list.png)
