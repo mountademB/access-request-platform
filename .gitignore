@@ -1,0 +1,28 @@
+# Java / Spring
+target/
+*.class
+*.log
+
+# Maven wrapper cache
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Misc
+*.tmp
